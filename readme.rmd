@@ -1,0 +1,59 @@
+# Gene Clustering by Genomic Distance (Jupyter Project)
+
+Description:
+
+Ce mini-projet Jupyter Notebook illustre comment regrouper des gènes en clusters selon la distance génomique qui les sépare.
+
+L’idée :  
+- deux gènes sont dans le même cluster si la distance entre la fin du premier et le début du suivant est ≤ seuil(ex. 1000 pb)  
+- sinon, ils appartiennent à des clusters différents.
+
+Ce projet constitue un exercice de bioinformatique en Python, visant à manipuler des données génomiques avec `pandas` et à explorer la logique des clusters.
+
+---
+
+ Objectifs du projet:
+
+- Lire un fichier CSV de gènes avec leurs positions génomiques (`Start`, `End`)  
+- Calculer les distances entre gènes successifs  
+- Identifier les groupes de gènes (clusters) selon un seuil choisi 
+- Visualiser les résultats dans un tableau final
+
+---
+
+ Organisation du projet
+
+gene_cluster_project/
+│
+├── genes.csv # Fichier d’entrée contenant les gènes
+├── cluster_gene.ipynb # Notebook Jupyter principal
+└── README.md # Ce fichier
+
+---
+
+ Fichier d'entrée:
+
+Format CSV, doit être trié par la colonne 'Start'
+
+---
+
+Prérequis
+
+Python ≥ 3.8
+
+Jupyter Notebook
+
+pandas
+
+Installation rapide :
+
+pip install jupyter pandas
+
+
+Lancer le notebook :
+
+jupyter notebook cluster_gene.ipynb
+
+
+
+

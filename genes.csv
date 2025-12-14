@@ -1,0 +1,6 @@
+Chr;Gene_id;Start;End
+chr1;geneA;100;500
+chr1;geneB;600;900
+chr1;geneC;1200;1600
+chr1;geneD;5000;5400
+chr1;geneE;5600;6000
